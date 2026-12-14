@@ -26,7 +26,7 @@ Mở hộp thoại `Save Options` cho phép xuất hàng loạt các layer trong
 
 - Quy tắc đặt tên tệp: `<tên-layer>.<ext>` (các ký tự không hợp lệ trong tên layer tự động được thay bằng `_`).
 - Thông số theo định dạng:
-  - **PNG**: PNG-24 nền trong suốt, nén mức `9`, tự động ẩn `Background`.
+  - **PNG**: PNG-24 nền trong suốt, `Compression = 0` (Large file size / Fastest saving), `Interlaced = false`, tự động ẩn `Background`.
   - **JPG**: Baseline Optimized, nhúng Color Profile, `Quality = 8`, tự động bật `Background`.
   - **WebP**: Lossy `Quality = 100`, giữ dữ liệu XMP, EXIF và Photoshop Extras, lưu dưới dạng bản sao (`copy = true`) để không ghi đè hoặc đổi tên tài liệu PSD đang mở.
 - Sau mỗi lượt xuất, script tự động khôi phục nguyên vẹn trạng thái ẩn/hiện ban đầu của `Background`, `export` và các layer con, đảm bảo không rò rỉ trạng thái giữa các lần bấm nút khác nhau.

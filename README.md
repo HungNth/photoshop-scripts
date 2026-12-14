@@ -12,10 +12,13 @@
 
 ## Danh mục script
 
-### 1. Xuất ảnh hàng loạt ([Xem tổng quan nhóm](./docs/export/README.md))
+### 1. Xuất ảnh ([Xem tổng quan nhóm](./docs/export/README.md))
 
 | Script                                                                            | Công dụng                                                                 | Yêu cầu chính                             | Hướng dẫn                                                     |
 | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ----------------------------------------- | ------------------------------------------------------------- |
+| [`quick-export-jpg.jsx`](./scripts/export/quick-export-jpg.jsx)                   | Xuất nhanh tài liệu đang mở sang `.jpg` (WYSIWYG), tối ưu cho Action      | Đang mở tài liệu                          | [Chi tiết](./docs/export/quick-export-jpg/README.md)          |
+| [`quick-export-png.jsx`](./scripts/export/quick-export-png.jsx)                   | Xuất nhanh tài liệu đang mở sang `.png` (WYSIWYG), tối ưu cho Action      | Đang mở tài liệu                          | [Chi tiết](./docs/export/quick-export-png/README.md)          |
+| [`quick-export-webp.jsx`](./scripts/export/quick-export-webp.jsx)                 | Xuất nhanh tài liệu đang mở sang `.webp` (WYSIWYG), tối ưu cho Action     | Đang mở tài liệu, Photoshop 2022 (v23)+   | [Chi tiết](./docs/export/quick-export-webp/README.md)         |
 | [`export-jpg-by-layer-name.jsx`](./scripts/export/export-jpg-by-layer-name.jsx)   | Xuất từng layer trong `export` thành `.jpg` theo tên layer                | Đang mở PSD, Layer Group `export`         | [Chi tiết](./docs/export/export-jpg-by-layer-name/README.md)  |
 | [`export-png-by-layer-name.jsx`](./scripts/export/export-png-by-layer-name.jsx)   | Xuất từng layer trong `export` thành `.png` nền trong suốt theo tên layer | Đang mở PSD, Layer Group `export`         | [Chi tiết](./docs/export/export-png-by-layer-name/README.md)  |
 | [`export-jpg-by-id-sequence.jsx`](./scripts/export/export-jpg-by-id-sequence.jsx) | Xuất ảnh `.jpg` đặt tên theo mẫu `<id>_<STT>.jpg`                         | Đang mở PSD, `export`, `id`               | [Chi tiết](./docs/export/export-jpg-by-id-sequence/README.md) |
@@ -47,7 +50,7 @@
 ### Cài đặt cố định vào menu Photoshop
 
 > [!TIP]
-> Cài vào thư mục `Presets/Scripts` giúp gọi nhanh script trực tiếp từ menu **File > Scripts** (các script nhóm `cleanup` sẽ hiển thị trong menu với tiền tố `[M]`).
+> Cài vào thư mục `Presets/Scripts` giúp gọi nhanh script trực tiếp từ menu **File > Scripts** (nhóm `cleanup` hiển thị với tiền tố `[M]`), đồng thời cho phép gắn các script `Quick Export` vào **Photoshop Action** qua lệnh **Insert Menu Item...**.
 
 1. Sao chép các tệp `.jsx` mong muốn vào thư mục cài đặt của Photoshop:
    - **Windows:** `C:\Program Files\Adobe\Adobe Photoshop <Phiên bản>\Presets\Scripts\`

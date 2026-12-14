@@ -19,7 +19,7 @@ Xuất hàng loạt các layer nằm trong **Export Group** (`export`) thành �
 
 ## Kết quả đầu ra
 
-- Định dạng: `.png` (PNG-24 có kênh trong suốt, `Interlaced = false`, mức nén `9`, phần mở rộng viết thường).
+- Định dạng: `.png` (PNG-24 có kênh trong suốt, `Interlaced = false`, `Compression = 0` — Large file size / Fastest saving, phần mở rộng viết thường).
 - Quy tắc đặt tên tệp: `<tên-layer>.png`. Các ký tự không hợp lệ (`\`, `/`, `:`, `*`, `?`, `"`, `<`, `>`, `|`) sẽ tự động chuyển thành `_`.
 - Trạng thái PSD sau khi chạy: khôi phục nguyên vẹn trạng thái ẩn/hiện ban đầu của Layer `Background`, Layer Group `export` và từng layer con bên trong.
 
