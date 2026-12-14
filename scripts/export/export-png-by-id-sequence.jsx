@@ -38,7 +38,7 @@ function sanitizeFileName(name, fallback) {
 
 function savePNG(doc, saveFile) {
   var opts = new PNGSaveOptions();
-  opts.compression = 9;
+  opts.compression = 0;
   opts.interlaced = false;
   doc.saveAs(saveFile, opts, true, Extension.LOWERCASE);
 }
